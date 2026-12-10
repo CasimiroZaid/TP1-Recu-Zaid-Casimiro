@@ -1,0 +1,7 @@
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\bin\Debug\TP1-Recu-ZaidCasimiro.exe.config
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\bin\Debug\TP1-Recu-ZaidCasimiro.exe
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\bin\Debug\TP1-Recu-ZaidCasimiro.pdb
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\obj\Debug\TP1-Recu-ZaidCasimiro.csproj.AssemblyReference.cache
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\obj\Debug\TP1-Recu-ZaidCasimiro.csproj.CoreCompileInputs.cache
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\obj\Debug\TP1-Recu-ZaidCasimiro.exe
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\TP1-Recu-ZaidCasimiro\obj\Debug\TP1-Recu-ZaidCasimiro.pdb

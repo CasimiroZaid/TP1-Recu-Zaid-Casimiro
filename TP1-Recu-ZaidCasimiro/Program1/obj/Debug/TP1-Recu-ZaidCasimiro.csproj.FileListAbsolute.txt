@@ -1,0 +1,7 @@
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\bin\Debug\Program1.exe.config
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\bin\Debug\Program1.exe
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\bin\Debug\Program1.pdb
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\obj\Debug\TP1-Recu-ZaidCasimiro.csproj.AssemblyReference.cache
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\obj\Debug\TP1-Recu-ZaidCasimiro.csproj.CoreCompileInputs.cache
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\obj\Debug\Program1.exe
+C:\Users\zaidc\source\repos\TP1-Recu-ZaidCasimiro\Program1\obj\Debug\Program1.pdb
